@@ -53,7 +53,7 @@ A aplicação permite realizar operações básicas de CRUD (Create, Read, Updat
    `npm run dev`
 
 🌐 A aplicação estará rodando em:
-   `http://localhost:3030`
+   `http://localhost:3003`
 
 🧪 Como testar a API
 
